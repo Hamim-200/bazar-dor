@@ -34,7 +34,7 @@ Users can explore minimum and maximum prices across different markets, monitor p
 
 ## Live Demo
 
-**Live Application:** [BazarDor](https://your-deployment-link.vercel.app)
+**Live Application:** [BazarDor](https://bazar-dor-tau-nine.vercel.app/)
 
 ## Future Improvements
 
